@@ -1,11 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="RM favicon">
   <rect width="64" height="64" rx="16" fill="#0d2342" />
-  <path
-    d="M17 47V17h14.6c4.4 0 7.8 3.2 7.8 7.4 0 3.2-1.9 5.7-4.7 6.8L41.8 47h-7.3L28.3 33h-4.7v14H17Zm6.6-19.2h6.8c1.8 0 3-1.2 3-2.9 0-1.8-1.2-2.9-3-2.9h-6.8v5.8Z"
+  <text
+    x="32"
+    y="39"
+    text-anchor="middle"
+    font-family="Arial, Helvetica, sans-serif"
+    font-size="24"
+    font-weight="700"
     fill="#ffffff"
-  />
-  <path
-    d="M44.7 47V17h2.8l6.7 13.7L60.9 17h2.1v30h-6v-15l-4.5 9.4h-1.8L46.2 32v15h-1.5Z"
-    fill="#ffffff"
-  />
+  >
+    RM
+  </text>
 </svg>
