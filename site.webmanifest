@@ -1,0 +1,15 @@
+{
+  "name": "Rohan Malhotra Portfolio",
+  "short_name": "Rohan",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "theme_color": "#0d2342",
+  "background_color": "#f4f7fb",
+  "display": "standalone"
+}
